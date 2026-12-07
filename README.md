@@ -15,7 +15,7 @@
 ✅ Support for Angular standalone components  
 ✅ Customizable output paths  
 ✅ User config file for defaults  
-✅ Works with any Angular project
+✅ Designed for Angular projects; verify compatibility with your Angular version
 
 ---
 
@@ -87,8 +87,9 @@ Example:
 
 ```bash
 npx ngcn add button
-and it will use your defaults!
 ```
+
+The CLI uses the defaults from your configuration.
 
 
 📦 Template Structure
@@ -149,7 +150,9 @@ export class ButtonComponent {}
 ✅ Easily extendable with your own templates
 ✅ Simple CLI interface with powerful config options
 
-🤝 Contributing
+**Note:** The current generator writes files to the configured target directory and may overwrite existing generated files. Use a clean Git working tree and review the diff before committing.
+
+## Contributing
 Pull requests are welcome! Feel free to fork this repo and add:
 
 More themes
@@ -157,3 +160,5 @@ More themes
 More component templates
 
 Additional CLI features
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for local development and [SECURITY.md](SECURITY.md) for private vulnerability reporting.
